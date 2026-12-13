@@ -1,0 +1,40 @@
+---
+title: "Key Management: Non-Custodial Key Infrastructure"
+description: "Use Turnkey's secure enclave infrastructure for encryption key escrow and disaster recovery"
+sidebarTitle: "Overview"
+icon: "key"
+docType: "explanation"
+products: ["key-management"]
+status: "stable"
+keywords: ["key management", "encryption", "escrow", "disaster recovery", "HSM"]
+---
+
+# Key Management
+
+Turnkey's key infrastructure extends beyond wallet signing to general-purpose
+cryptographic key management. Use secure enclaves to escrow encryption keys,
+manage disaster recovery, and maintain non-custodial control.
+
+## Solutions
+
+<CardGroup cols={2}>
+  <Card title="Encryption Key Escrow" icon="lock" href="/solutions/encryption-key-escrow">
+    Securely escrow encryption keys with non-custodial infrastructure
+  </Card>
+  <Card title="Disaster Recovery" icon="shield" href="/solutions/disaster-recovery">
+    Key backup and recovery for business continuity
+  </Card>
+</CardGroup>
+
+## How It Works
+
+Turnkey's key management uses the same secure enclave infrastructure that powers
+Embedded Wallets and Company Wallets. Keys are generated and stored within
+hardware-backed secure enclaves, with access controlled by policies and quorum approvals.
+
+<CardGroup cols={2}>
+  <Card title="Security Architecture" icon="building-shield" href="/security/our-approach" />
+  <Card title="Secure Enclaves" icon="microchip" href="/security/secure-enclaves" />
+  <Card title="Non-Custodial Design" icon="user-shield" href="/security/non-custodial-key-mgmt" />
+  <Card title="Quorum OS" icon="users" href="/products/company-wallets/features/security/quorum-os" />
+</CardGroup>
